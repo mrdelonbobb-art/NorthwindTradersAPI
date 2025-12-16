@@ -14,6 +14,6 @@ public interface ProductDao {
 
     void deleteById(int id);
 
-    static void updateById(int id, Product product);
+    void updateById(int id, Product product);
 
 }
